@@ -7,15 +7,20 @@
  * chỉ cần dán vào biến GA_MEASUREMENT_ID dưới đây. Toàn bộ các trang sẽ tự động kích hoạt.
  */
 (function () {
-  // === ĐIỀN MÃ MEASUREMENT ID VÀO ĐÂY (VD: 'G-1234567890') ===
-  const GA_MEASUREMENT_ID = 'G-2M21GSPT7Z';
+  // === MÃ MEASUREMENT ID GOOGLE ANALYTICS 4 ===
+  const GA_MEASUREMENT_ID = 'G-0BJP6BZRF8';
 
-  // Nếu chưa điền hoặc là mã placeholder thì không thực hiện gì (không gây lỗi console, không gửi request rác)
+  // Nếu chưa điền hoặc là mã placeholder thì không thực hiện gì
   if (
     !GA_MEASUREMENT_ID ||
     !GA_MEASUREMENT_ID.startsWith('G-') ||
     GA_MEASUREMENT_ID.includes('XXXXX')
   ) {
+    return;
+  }
+
+  // Nếu trang đã có gtag nhúng trực tiếp (như index.html) thì không tải lại để tránh duplicate hit
+  if (window.gtag && window.dataLayer && window.dataLayer.length > 0) {
     return;
   }
 
