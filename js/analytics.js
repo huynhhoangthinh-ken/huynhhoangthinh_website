@@ -38,7 +38,6 @@
   window.gtag = gtag;
 
   gtag('js', new Date());
-  gtag('config', GA_MEASUREMENT_ID, {
-    send_page_view: true
-  });
+  gtag('config', 'G-0BJP6BZRF8', { send_page_view: true });
+  gtag('config', 'G-2M21GSPT7Z', { send_page_view: true });
 })();
