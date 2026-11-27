@@ -9,6 +9,12 @@
   'use strict';
 
   let postsData = [];
+  let slugMapData = {};
+
+  function getArticleUrl(id) {
+    const slug = slugMapData && slugMapData[String(id)];
+    return slug ? `/article/${slug}/` : `/article/${id}/`;
+  }
 
   // Knowledge Base Keywords & Pre-computed Highlights
   const LUXURY_KNOWLEDGE = {
@@ -45,10 +51,14 @@
     ]
   };
 
-  // Fetch posts.json on load (with dynamic timestamp to prevent stale cache)
-  fetch('data/posts.json?t=' + new Date().getTime())
+  // Fetch posts.json & slug_map.json on load (with absolute paths so it works on /article/<slug>/ pages)
+  fetch('/data/posts.json?t=' + new Date().getTime())
     .then(r => r.json())
     .then(data => { postsData = data; })
+    .catch(() => {});
+  fetch('/data/slug_map.json')
+    .then(r => r.json())
+    .then(data => { slugMapData = data; })
     .catch(() => {});
 
   // Build DOM Elements
@@ -336,8 +346,8 @@
       if (matched) {
         return {
           html: `Dạ em tìm thấy bài viết chuẩn xác đúng ý Quý khách đang quan tâm đây ạ:<br><br>
-          <a class="ai-item-card" href="article.html?id=${matched.id}">
-            <img src="${matched.image || 'assets/vehicles/koenigsegg_jesko.jpg'}" alt="${matched.title}">
+          <a class="ai-item-card" href="${getArticleUrl(matched.id)}">
+            <img src="${matched.image || '/assets/vehicles/koenigsegg_jesko.jpg'}" alt="${matched.title}">
             <div class="ai-item-card-body">
               <div class="ai-item-card-title">${matched.title}</div>
               <div class="ai-item-card-desc">${matched.excerpt ? matched.excerpt.substring(0, 100) + '...' : ''}</div>
@@ -358,8 +368,8 @@
   function createItemCardHTML(item) {
     if (!item) return '';
     return `
-      <a class="ai-item-card" href="article.html?id=${item.id}">
-        <img src="${item.img}" alt="${item.name}">
+      <a class="ai-item-card" href="${getArticleUrl(item.id)}">
+        <img src="${item.img.startsWith('/') ? item.img : '/' + item.img}" alt="${item.name}">
         <div class="ai-item-card-body">
           <div class="ai-item-card-title">${item.name}</div>
           <div class="ai-item-card-desc">${item.desc} &bull; <strong style="color:#c9a96e;">${item.price}</strong></div>

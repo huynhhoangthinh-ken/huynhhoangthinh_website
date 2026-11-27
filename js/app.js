@@ -252,10 +252,17 @@ window.activateTab = function(tabId) {
   }
 
   if (editorialGrid) {
-    fetch('data/posts.json?t=' + new Date().getTime())
-      .then(response => response.json())
-      .then(posts => {
+    Promise.all([
+      fetch('/data/posts.json?t=' + new Date().getTime()).then(r => r.json()),
+      fetch('/data/slug_map.json').then(r => r.json()).catch(() => ({}))
+    ])
+      .then(([posts, slugMap]) => {
         let currentFilter = 'all';
+
+        function getArticleUrl(id) {
+          const slug = slugMap && slugMap[String(id)];
+          return slug ? `/article/${slug}/` : `/article/${id}/`;
+        }
 
         function renderPosts(filter) {
           editorialGrid.innerHTML = '';
@@ -264,9 +271,10 @@ window.activateTab = function(tabId) {
           filtered.forEach(post => {
             const cat = getPostCategory(post);
             const catLabel = getCategoryLabel(cat);
+            const articleUrl = getArticleUrl(post.id);
             const postHTML = `
               <div class="grid-card" data-category="${cat}">
-                <a href="article.html?id=${post.id}" style="display: block; text-decoration: none; color: inherit;">
+                <a href="${articleUrl}" style="display: block; text-decoration: none; color: inherit;">
                   <div class="grid-img" style="position: relative;">
                     <img src="${post.image}" alt="${post.title}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
                     <span style="position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,0.8); color: #c9a96e; font-size: 0.65rem; font-weight: 700; padding: 4px 8px; border-radius: 3px; letter-spacing: 0.05em; backdrop-filter: blur(4px);">
@@ -280,7 +288,7 @@ window.activateTab = function(tabId) {
                   ${post.excerpt}
                 </p>
                 <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto;">
-                  <a href="article.html?id=${post.id}" class="editorial-btn" style="flex: 1; text-align: center; margin-top: 0; padding: 8px 12px;">Đọc Chi Tiết</a>
+                  <a href="${articleUrl}" class="editorial-btn" style="flex: 1; text-align: center; margin-top: 0; padding: 8px 12px;">Đọc Chi Tiết</a>
                   <a href="https://zalo.me/0906060036" target="_blank" rel="noopener noreferrer" class="editorial-btn" style="background-color: #0068FF; color: white; border-color: #0068FF; margin-top: 0; padding: 8px 12px; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px;">
                     <i class="fa-solid fa-comment-dots"></i> Zalo CEO
                   </a>
