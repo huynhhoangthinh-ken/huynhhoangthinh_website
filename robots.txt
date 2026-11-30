@@ -10,16 +10,16 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-# Bing Search & Microsoft Copilot
+# Bing Search & Copilot
 User-agent: Bingbot
 Allow: /
 
-# Perplexity AI Search Discovery
-User-agent: PerplexityBot
+# Anthropic Claude Search & Discovery
+User-agent: ClaudeBot
 Allow: /
 
-# Anthropic Search Discovery (Search only, separate from training crawler)
-User-agent: Claude-SearchBot
+# Perplexity AI Search
+User-agent: PerplexityBot
 Allow: /
 
 # Disallow scanning of non-existent CMS utility paths

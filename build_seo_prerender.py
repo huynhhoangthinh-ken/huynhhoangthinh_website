@@ -478,8 +478,8 @@ def main():
     <div class="zalo-icon"><i class="fa-solid fa-comment-dots"></i></div>
   </a>
 
-  <script src="/js/app.js?v=20260903_1"></script>
-  <script src="/js/ai-chatbot.js?v=20260902_1"></script>
+  <script src="/js/app.js?v=20261127_1"></script>
+  <script src="/js/ai-chatbot.js?v=20261127_1"></script>
 </body>
 </html>
 """
@@ -520,12 +520,13 @@ def main():
 
     print("🗺️ [Step 4/6] Creating XML sitemap and robots.txt...")
     # Generate sitemap.xml
+    today_iso = datetime.now().strftime("%Y-%m-%d")
     xml_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
         '  <url>',
         f'    <loc>{SITE_URL}/</loc>',
-        '    <lastmod>2026-09-03</lastmod>',
+        f'    <lastmod>{today_iso}</lastmod>',
         '    <changefreq>daily</changefreq>',
         '    <priority>1.0</priority>',
         '  </url>'
@@ -541,7 +542,7 @@ def main():
 
     with open('sitemap.xml', 'w', encoding='utf-8') as f:
         f.write('\n'.join(xml_lines) + '\n')
-    print("Saved sitemap.xml with 156 URLs (Homepage + 155 articles).")
+    print(f"Saved sitemap.xml with {len(sitemap_entries) + 1} URLs (Homepage + {len(sitemap_entries)} articles).")
 
     # Generate robots.txt
     robots_content = f"""# robots.txt for {SITE_URL}
@@ -585,11 +586,21 @@ Sitemap: {SITE_URL}/sitemap.xml
     article_html_update = f"""<!DOCTYPE html>
 <html lang="vi">
 <head>
-  <!-- Google Analytics 4 -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0BJP6BZRF8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+
+    gtag('config', 'G-0BJP6BZRF8');
+    gtag('config', 'G-2M21GSPT7Z');
+  </script>
   <script src="/js/analytics.js" defer></script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
   <title>Tạp chí & Góc Nhìn - HUỲNH HOÀNG THỊNH</title>
   
   <script>
