@@ -1,13 +1,16 @@
 # HUYNHHOANGTHINH.COM — URL MIGRATION & REDIRECT MAP
 
 **Date:** September 3, 2026  
-**Total Mapped URLs:** 156 Articles  
+**Total Mapped URLs:** 159 Articles  
 **Redirect Type:** Permanent 301 / Canonical Replacement  
 
 All legacy query parameter URLs (`/article.html?id=XXX` and `/article?id=XXX`) and ID routes (`/article/XXX/`) permanently map to the new canonical keyword slug URLs (`/article/<slug>/`).
 
 | Post ID | Legacy URL | Canonical Slug URL | Article Title |
 | :--- | :--- | :--- | :--- |
+| `817` | `/article?id=817` | [`/article/bat-dong-san-sieu-sang-viet-nam-cuoi-2026-lan-song-san/`](https://huynhhoangthinh.com/article/bat-dong-san-sieu-sang-viet-nam-cuoi-2026-lan-song-san/) | Bất Động Sản Siêu Sang Việt Nam Cuối 2026: Làn Sóng Săn Lùng Dinh Thự Ven Sông & Đô Thị Sân Bay Long Thành Của Giới UHNW |
+| `816` | `/article?id=816` | [`/article/xu-huong-nghi-duong-xa-xi-tham-lang-quiet-luxury-tai-viet/`](https://huynhhoangthinh.com/article/xu-huong-nghi-duong-xa-xi-tham-lang-quiet-luxury-tai-viet/) | Xu Hướng Nghỉ Dưỡng Xa Xỉ Thầm Lặng (Quiet Luxury) Tại Việt Nam 2026: Khi Giới Tinh Hoa Chọn Biệt Phủ Biệt Lập |
+| `815` | `/article?id=815` | [`/article/thi-truong-du-thuyen-ben-dau-rieng-ven-song-sai-gon-vinh/`](https://huynhhoangthinh.com/article/thi-truong-du-thuyen-ben-dau-rieng-ven-song-sai-gon-vinh/) | Thị Trường Du Thuyền & Bến Đậu Riêng Ven Sông Sài Gòn – Vịnh Hạ Long Cuối 2026: Biểu Tượng Tài Sản Mới Của Doanh Nhân Việt |
 | `814` | `/article?id=814` | [`/article/thi-truong-bat-dong-san-sieu-sang-tphcm-cuoi-2026-5-tieu/`](https://huynhhoangthinh.com/article/thi-truong-bat-dong-san-sieu-sang-tphcm-cuoi-2026-5-tieu/) | Thị Trường Bất Động Sản Siêu Sang TP.HCM Cuối 2026: 5 Tiêu Chuẩn Định Giá Dinh Thự Di Sản Của Giới Thượng Lưu |
 | `801` | `/article?id=801` | [`/article/review-so-maldives-ban-tuyen-ngon-thoi-trang-avant-garde-giua-thien/`](https://huynhhoangthinh.com/article/review-so-maldives-ban-tuyen-ngon-thoi-trang-avant-garde-giua-thien/) | Review SO/ Maldives: Bản Tuyên Ngôn Thời Trang Avant-Garde Giữa Thiên Đường Ấn Độ Dương — Trải Nghiệm Thực Tế Của Huỳnh Hoàng Thịnh |
 | `802` | `/article?id=802` | [`/article/six-senses-con-dao-tuyet-tac-an-minh-ben-bo-vinh-dat/`](https://huynhhoangthinh.com/article/six-senses-con-dao-tuyet-tac-an-minh-ben-bo-vinh-dat/) | Six Senses Côn Đảo: Tuyệt Tác Ẩn Mình Bên Bờ Vịnh Đất Dốc & Triết Lý Nghỉ Dưỡng Tái Sinh Thuần Khiết |
