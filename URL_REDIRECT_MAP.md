@@ -1,13 +1,16 @@
 # HUYNHHOANGTHINH.COM — URL MIGRATION & REDIRECT MAP
 
 **Date:** September 3, 2026  
-**Total Mapped URLs:** 159 Articles  
+**Total Mapped URLs:** 162 Articles  
 **Redirect Type:** Permanent 301 / Canonical Replacement  
 
 All legacy query parameter URLs (`/article.html?id=XXX` and `/article?id=XXX`) and ID routes (`/article/XXX/`) permanently map to the new canonical keyword slug URLs (`/article/<slug>/`).
 
 | Post ID | Legacy URL | Canonical Slug URL | Article Title |
 | :--- | :--- | :--- | :--- |
+| `820` | `/article?id=820` | [`/article/thi-truong-bat-dong-san-hang-sang-tphcm-thang-122026-cu-hich/`](https://huynhhoangthinh.com/article/thi-truong-bat-dong-san-hang-sang-tphcm-thang-122026-cu-hich/) | Thị Trường Bất Động Sản Hạng Sang TP.HCM Tháng 12/2026: Cú Hích Vành Đai 3 & Làn Sóng Săn Tài Sản Độc Bản |
+| `819` | `/article?id=819` | [`/article/quan-ly-gia-san-nghe-thuat-suu-tam-tai-san-xa-xi/`](https://huynhhoangthinh.com/article/quan-ly-gia-san-nghe-thuat-suu-tam-tai-san-xa-xi/) | Quản Lý Gia Sản & Nghệ Thuật Sưu Tầm Tài Sản Xa Xỉ Tại Việt Nam Cuối 2026: Đồng Hồ Hiếm, Siêu Xe & Dinh Thự |
+| `818` | `/article?id=818` | [`/article/top-diem-den-nghi-duong-rieng-tu-dip-tet-2027-cho-gioi/`](https://huynhhoangthinh.com/article/top-diem-den-nghi-duong-rieng-tu-dip-tet-2027-cho-gioi/) | Top Điểm Đến Nghỉ Dưỡng Riêng Tư Dịp Tết 2027 Cho Giới Tinh Hoa Việt: Từ Vịnh Biển Đến Điền Trang Ven Hồ |
 | `817` | `/article?id=817` | [`/article/bat-dong-san-sieu-sang-viet-nam-cuoi-2026-lan-song-san/`](https://huynhhoangthinh.com/article/bat-dong-san-sieu-sang-viet-nam-cuoi-2026-lan-song-san/) | Bất Động Sản Siêu Sang Việt Nam Cuối 2026: Làn Sóng Săn Lùng Dinh Thự Ven Sông & Chiến Lược Đón Chu Kỳ Hạ Tầng 2027–2028 |
 | `816` | `/article?id=816` | [`/article/xu-huong-nghi-duong-xa-xi-tham-lang-quiet-luxury-tai-viet/`](https://huynhhoangthinh.com/article/xu-huong-nghi-duong-xa-xi-tham-lang-quiet-luxury-tai-viet/) | Xu Hướng Nghỉ Dưỡng Xa Xỉ Thầm Lặng (Quiet Luxury) Tại Việt Nam 2026: Khi Giới Tinh Hoa Chọn Biệt Phủ Biệt Lập |
 | `815` | `/article?id=815` | [`/article/thi-truong-du-thuyen-ben-dau-rieng-ven-song-sai-gon-vinh/`](https://huynhhoangthinh.com/article/thi-truong-du-thuyen-ben-dau-rieng-ven-song-sai-gon-vinh/) | Thị Trường Du Thuyền & Bến Đậu Riêng Ven Sông Sài Gòn – Vịnh Hạ Long Cuối 2026: Biểu Tượng Tài Sản Mới Của Doanh Nhân Việt |

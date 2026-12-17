@@ -2,9 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://huynhhoangthinh.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://huynhhoangthinh.com/article/thi-truong-bat-dong-san-hang-sang-tphcm-thang-122026-cu-hich/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://huynhhoangthinh.com/article/quan-ly-gia-san-nghe-thuat-suu-tam-tai-san-xa-xi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://huynhhoangthinh.com/article/top-diem-den-nghi-duong-rieng-tu-dip-tet-2027-cho-gioi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://huynhhoangthinh.com/article/bat-dong-san-sieu-sang-viet-nam-cuoi-2026-lan-song-san/</loc>
